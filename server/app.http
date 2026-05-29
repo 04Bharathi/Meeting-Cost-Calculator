@@ -1,0 +1,29 @@
+GET http://localhost:5000/api/meetings/test
+
+
+### calculate ###
+POST http://localhost:5000/api/meetings/calculate
+Content-Type: application/json
+
+{
+  "duration": 60,
+  "attendees": [
+    {
+      "name": "John",
+      "hourlyCost": 500
+    },
+    {
+      "name": "Jane",
+      "hourlyCost": 1000
+    }
+  ]
+}
+
+#### 
+POST http://localhost:5000/api/meetings/recommendation
+Content-Type: application/json
+
+{
+  "agenda": "Weekly status update",
+  "totalCost": 1500
+}
